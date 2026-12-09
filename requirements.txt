@@ -1,0 +1,7 @@
+- Python
+- Pandas
+- NumPy
+- Scikitlearn
+- Matplotlib
+- Seaborn
+- Google Colab / VS Code
